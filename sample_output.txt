@@ -1,0 +1,8 @@
+Raw records: 3710 Clean records: 3644 Customers: 180
+Best k: 2 Silhouette: 0.563
+         Customers  Mean_Recency  Mean_Frequency  Mean_Monetary       Segment_Name
+Cluster                                                                           
+0               88          6.16           15.14        2361.80         High Value
+1               92         43.88            5.72         543.92  Occasional Buyers
+Example recommendations for customer 1001: []
+Data are synthetic; recommendations are illustrative, not personalized production advice.
