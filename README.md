@@ -1,7 +1,7 @@
 # E-Commerce Customer Segmentation & Recommendation Analysis
 
 **Author:** MD Yash Johar Ali  
-**Project:** Nexvia Technologies AI & ML Internship, Day 41 onward
+**Project:** Veda-Technology AI & ML Internship, Day 41 onward
 
 > **Dataset notice:** The transactions are synthetically generated for educational demonstration, not real customer purchases.
 
